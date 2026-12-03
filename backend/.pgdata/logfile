@@ -1,0 +1,18 @@
+2026-12-03 21:01:32.566 IST [64622] LOG:  starting PostgreSQL 18.7 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit
+2026-12-03 21:01:32.568 IST [64622] LOG:  listening on IPv6 address "::1", port 5432
+2026-12-03 21:01:32.568 IST [64622] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-12-03 21:01:32.591 IST [64622] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2026-12-03 21:01:32.638 IST [64628] LOG:  database system was interrupted; last known up at 2026-12-03 21:00:51 IST
+2026-12-03 21:01:32.787 IST [64628] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-03 21:01:32.809 IST [64628] LOG:  redo starts at 0/17B7D20
+2026-12-03 21:01:32.809 IST [64628] LOG:  invalid record length at 0/17B7D58: expected at least 24, got 0
+2026-12-03 21:01:32.809 IST [64628] LOG:  redo done at 0/17B7D20 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-03 21:01:32.849 IST [64626] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-03 21:01:33.019 IST [64626] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.046 s, sync=0.022 s, total=0.192 s; sync files=2, longest=0.012 s, average=0.011 s; distance=0 kB, estimate=0 kB; lsn=0/17B7D58, redo lsn=0/17B7D58
+2026-12-03 21:01:33.045 IST [64622] LOG:  database system is ready to accept connections
+2026-12-03 21:02:45.167 IST [64626] LOG:  checkpoint starting: immediate force wait
+2026-12-03 21:02:46.396 IST [64626] LOG:  checkpoint complete: wrote 1024 buffers (6.2%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.212 s, sync=0.895 s, total=1.230 s; sync files=372, longest=0.111 s, average=0.003 s; distance=9904 kB, estimate=9904 kB; lsn=0/2163E00, redo lsn=0/2163DA8
+2026-12-03 21:07:45.496 IST [64626] LOG:  checkpoint starting: time
+2026-12-03 21:07:50.726 IST [64626] LOG:  checkpoint complete: wrote 50 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.041 s, sync=0.065 s, total=5.231 s; sync files=16, longest=0.053 s, average=0.005 s; distance=350 kB, estimate=8948 kB; lsn=0/21BB9F0, redo lsn=0/21BB998
+2026-12-03 21:12:45.781 IST [64626] LOG:  checkpoint starting: time
+2026-12-03 21:12:47.084 IST [64626] LOG:  checkpoint complete: wrote 11 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.127 s, sync=0.054 s, total=1.304 s; sync files=9, longest=0.053 s, average=0.006 s; distance=4 kB, estimate=8054 kB; lsn=0/21BCA78, redo lsn=0/21BCA20
