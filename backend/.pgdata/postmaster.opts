@@ -1,1 +1,0 @@
-/usr/bin/postgres "-D" "/home/raavan/Projects/jira/backend/.pgdata"
